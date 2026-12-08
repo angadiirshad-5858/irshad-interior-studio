@@ -293,16 +293,34 @@ button {
         padding: 12px 20px;
     }
 }
-header {
-    position: fixed;
-    top: 0;
+/* COMMON GLASS BLUR HEADER FOR ALL PAGES */
+
+.site-header {
+    position: absolute;
+    top: 38px;
     left: 0;
     width: 100%;
-    z-index: 1000;
+    z-index: 999;
 
-    background: rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
+    background: rgba(10, 30, 27, 0.65) !important;
 
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Logo */
+.site-header .logo {
+    color: #fff !important;
+}
+
+/* Navigation */
+.site-header nav a {
+    color: #fff !important;
+}
+
+/* Hover */
+.site-header nav a:hover {
+    color: #D8D0C5 !important;
 }
