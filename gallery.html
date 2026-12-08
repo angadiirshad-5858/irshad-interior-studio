@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gallery | Irshad Interior Studio</title>
+
+<meta name="description" content="Explore the interior design inspiration gallery of Irshad Interior Studio, featuring elegant living rooms, bedrooms, kitchens and contemporary spaces.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --greige: #D8D0C5;
+    --teal: #004D4D;
+    --cream: #F5F2ED;
+    --dark: #252927;
+    --white: #FFFFFF;
+    --muted: #777873;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(245, 242, 237, 0.96);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(0, 77, 77, 0.12);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--teal);
+    font-size: 24px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--teal);
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 7px;
+}
+
+.nav-cta {
+    background: var(--teal);
+    color: white !important;
+    padding: 13px 19px;
+}
+
+.nav-cta:hover {
+    background: #006565;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--teal);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+
+ background:
+    linear-gradient(
+        90deg,
+        rgba(13, 35, 32, 0.90),
+        rgba(13, 35, 32, 0.60),
+        rgba(13, 35, 32, 0.25)
+    ),
+    url("images/interior-desing4.jpeg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 750px;
+    padding: 90px 0;
+    animation: fadeUp 1s ease both;
+}
+
+.eyebrow {
+    display: block;
+    color: var(--greige);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 80px);
+    font-weight: 500;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 550px;
+    color: #e5e6df;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 16px 25px;
+    background: var(--greige);
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.hero-caption {
+    position: absolute;
+    right: 5%;
+    bottom: 35px;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 95px 0 45px;
+}
+
+.section-label {
+    display: block;
+    color: var(--teal);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 4vw, 51px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    max-width: 700px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* FILTERS */
+
+.gallery-section {
+    padding: 30px 0 110px;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    border: 1px solid #d3cbc0;
+    padding: 12px 20px;
+    background: transparent;
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: white;
+}
+
+/* MASONRY-STYLE GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 230px;
+    gap: 18px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    background: var(--greige);
+    cursor: pointer;
+    isolation: isolate;
+    animation: galleryAppear 0.6s ease both;
+}
+
+.gallery-item.tall {
+    grid-row: span 2;
+}
+
+.gallery-item.wide {
+    grid-column: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition:
+        transform 0.8s cubic-bezier(.2, .7, .2, 1),
+        filter 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.09);
+    filter: brightness(0.78);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    color: white;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 35, 35, 0.85),
+        transparent 75%
+    );
+
+    opacity: 0;
+    transition: opacity 0.45s ease;
+}
+
+.gallery-item:hover .gallery-overlay,
+.gallery-item:focus-visible .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay span {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--greige);
+    margin-bottom: 8px;
+}
+
+.gallery-overlay h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.gallery-overlay p {
+    font-size: 12px;
+    margin-top: 7px;
+    color: #e4e6e0;
+}
+
+.gallery-item.hidden {
+    display: none;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(14, 22, 20, 0.96);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 65px 80px;
+}
+
+.lightbox.open {
+    display: flex;
+    animation: fadeIn 0.25s ease;
+}
+
+.lightbox-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+}
+
+.lightbox-caption {
+    color: white;
+    text-align: center;
+    margin-top: 18px;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.08);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover {
+    background: var(--teal);
+}
+
+.lightbox-close {
+    top: 25px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    font-size: 25px;
+}
+
+.lightbox-prev,
+.lightbox-next {
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    font-size: 25px;
+}
+
+.lightbox-prev {
+    left: 22px;
+}
+
+.lightbox-next {
+    right: 22px;
+}
+
+/* QUOTE BANNER */
+
+.quote-section {
+    background: var(--teal);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.quote-mark {
+    color: var(--greige);
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.quote-section h2 {
+    max-width: 850px;
+    margin: auto;
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: clamp(30px, 4vw, 47px);
+    line-height: 1.35;
+}
+
+.quote-section p {
+    margin-top: 22px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--greige);
+    text-transform: uppercase;
+}
+
+/* CTA */
+
+.cta-section {
+    padding: 100px 0;
+}
+
+.cta-box {
+    padding: 75px 25px;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(245,242,237,0.91),
+            rgba(245,242,237,0.93)
+        ),
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+
+    border: 1px solid rgba(0,77,77,0.12);
+}
+
+.cta-box p {
+    max-width: 600px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--teal);
+    color: white;
+    padding: 16px 27px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #006565;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #202725;
+    color: white;
+    padding: 55px 0 25px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-brand {
+    max-width: 340px;
+}
+
+.footer-brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #b9c0bb;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-links h4 {
+    color: var(--greige);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.footer-links a {
+    display: block;
+    color: #b9c0bb;
+    font-size: 13px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 22px;
+    color: #b9c0bb;
+    font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes galleryAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 220px;
+    }
+}
+
+@media (max-width: 760px) {
+    .navbar {
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        padding: 25px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        border-bottom: 1px solid #ddd5ca;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-links .nav-cta {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 470px;
+    }
+
+    .intro {
+        padding-top: 75px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 190px;
+        gap: 12px;
+    }
+
+    .gallery-item.wide {
+        grid-column: span 2;
+    }
+
+    .gallery-overlay {
+        padding: 14px;
+        opacity: 1;
+    }
+
+    .gallery-overlay h3 {
+        font-size: 19px;
+    }
+
+    .gallery-overlay p {
+        font-size: 10px;
+    }
+
+    .gallery-overlay span {
+        font-size: 9px;
+    }
+
+    .lightbox {
+        padding: 65px 15px;
+    }
+
+    .lightbox-prev {
+        left: 8px;
+    }
+
+    .lightbox-next {
+        right: 8px;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        width: 40px;
+        height: 40px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 450px) {
+    .logo {
+        font-size: 20px;
+    }
+
+    .gallery-grid {
+        grid-auto-rows: 155px;
+        gap: 9px;
+    }
+
+    .gallery-overlay {
+        padding: 10px;
+    }
+
+    .gallery-overlay h3 {
+        font-size: 16px;
+    }
+
+    .gallery-overlay p {
+        display: none;
+    }
+
+    .filter-btn {
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+
+    .hero-caption {
+        font-size: 9px;
+    }
+
+    .lightbox-caption {
+        font-size: 17px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+
+    <a href="index.html" class="logo">
+        Irshad Interior Studio
+        <span>Design • Detail • Living</span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html" class="nav-cta">Let's Connect ↗</a>
+    </nav>
+
+</div>
+
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+
+<div class="container">
+    <div class="hero-content">
+
+        <span class="eyebrow">The Art of Beautiful Living</span>
+
+        <h1>A Visual Journey<br>Through Design.</h1>
+
+        <p>
+            Discover inspiring interiors, thoughtful details,
+            harmonious colours, and spaces that celebrate
+            the beauty of everyday living.
+        </p>
+
+        <a href="#gallery" class="hero-btn">
+            Explore the Gallery ↘
+        </a>
+
+    </div>
+</div>
+
+<div class="hero-caption">DESIGN · TEXTURE · ATMOSPHERE</div>
+
+
+</section>
+
+<!-- INTRO -->
+
+<section class="intro container reveal">
+
+<span class="section-label">Our Inspiration Gallery</span>
+
+<h2 class="section-title">
+    Details Make the Difference.
+</h2>
+
+<p>
+    Explore a curated collection of interior design inspiration.
+    From peaceful bedrooms and inviting living rooms to
+    contemporary kitchens and workspaces, discover ideas
+    for creating spaces with character.
+</p>
+
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery-section container" id="gallery">
+
+
+<div class="filters reveal">
+
+    <button class="filter-btn active" data-filter="all">
+        All Spaces
+    </button>
+
+    <button class="filter-btn" data-filter="living">
+        Living Rooms
+    </button>
+
+    <button class="filter-btn" data-filter="bedroom">
+        Bedrooms
+    </button>
+
+    <button class="filter-btn" data-filter="kitchen">
+        Kitchens
+    </button>
+
+    <button class="filter-btn" data-filter="dining">
+        Dining
+    </button>
+
+    <button class="filter-btn" data-filter="office">
+        Workspaces
+    </button>
+
+</div>
+
+<div class="gallery-grid">
+
+    <!-- IMAGE 1 -->
+    <article class="gallery-item tall" data-category="living" tabindex="0"
+        role="button" aria-label="View elegant living room image"
+        data-title="Elegant Living">
+        <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+            alt="Elegant living room with contemporary furniture"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Living Room</span>
+            <h3>Elegant Living</h3>
+            <p>Warm tones and thoughtful textures</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 2 -->
+    <article class="gallery-item" data-category="bedroom" tabindex="0"
+        role="button" aria-label="View bedroom design"
+        data-title="A Quiet Retreat">
+        <img
+            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85"
+            alt="Calm contemporary bedroom design"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Bedroom</span>
+            <h3>A Quiet Retreat</h3>
+            <p>Comfort with understated elegance</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 3 -->
+    <article class="gallery-item" data-category="kitchen" tabindex="0"
+        role="button" aria-label="View modern kitchen"
+        data-title="Modern Kitchen">
+        <img
+            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85"
+            alt="Modern kitchen interior with refined finishes"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Kitchen</span>
+            <h3>Modern Kitchen</h3>
+            <p>Function meets timeless style</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 4 -->
+    <article class="gallery-item wide" data-category="dining" tabindex="0"
+        role="button" aria-label="View dining room inspiration"
+        data-title="The Art of Dining">
+        <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+            alt="Refined home interior and dining inspiration"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Dining & Living</span>
+            <h3>The Art of Dining</h3>
+            <p>Spaces made for gathering</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 5 -->
+    <article class="gallery-item" data-category="office" tabindex="0"
+        role="button" aria-label="View office interior"
+        data-title="Creative Workspace">
+        <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+            alt="Modern office interior with collaborative workspace"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Workspace</span>
+            <h3>Creative Workspace</h3>
+            <p>Inspired places to work</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 6 -->
+    <article class="gallery-item" data-category="living" tabindex="0"
+        role="button" aria-label="View contemporary living space"
+        data-title="Contemporary Calm">
+        <img
+            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+            alt="Contemporary interior with natural colours"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Living Space</span>
+            <h3>Contemporary Calm</h3>
+            <p>Simple lines and natural colours</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 7 -->
+    <article class="gallery-item tall" data-category="bedroom" tabindex="0"
+        role="button" aria-label="View peaceful bedroom inspiration"
+        data-title="The Natural Escape">
+        <img
+            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85"
+            alt="Peaceful bedroom with soft interior styling"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Bedroom</span>
+            <h3>The Natural Escape</h3>
+            <p>A restful space to recharge</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 8 -->
+    <article class="gallery-item" data-category="dining" tabindex="0"
+        role="button" aria-label="View elegant interior details"
+        data-title="Everyday Elegance">
+        <img
+            src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1000&q=85"
+            alt="Elegant interior styling and furniture"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Interior Details</span>
+            <h3>Everyday Elegance</h3>
+            <p>Thoughtful details in every corner</p>
+        </div>
+    </article>
+
+    <!-- IMAGE 9 -->
+    <article class="gallery-item wide" data-category="living" tabindex="0"
+        role="button" aria-label="View luxury living inspiration"
+        data-title="A Refined Home">
+        <img
+            src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
+            alt="Refined contemporary home interior"
+            loading="lazy">
+
+        <div class="gallery-overlay">
+            <span>Residential</span>
+            <h3>A Refined Home</h3>
+            <p>Comfort, proportion, and timeless design</p>
+        </div>
+    </article>
+
+</div>
+
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote-section reveal">
+
+
+<div class="quote-mark">“</div>
+
+<h2>
+    Good design is not just about how a space looks.
+    It is about how it makes you feel.
+</h2>
+
+<p>Irshad Interior Studio · Design Philosophy</p>
+
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta-section container">
+
+```
+<div class="cta-box reveal">
+
+    <span class="section-label">Let's Create Something Beautiful</span>
+
+    <h2 class="section-title">
+        Your Space Could Be Our Next Inspiration.
+    </h2>
+
+    <p>
+        Have an idea, a dream room, or a space ready for a new look?
+        Let's start a conversation about your interior design vision.
+    </p>
+
+    <a href="contact.html" class="cta-btn">
+        Contact Our Studio ↗
+    </a>
+
+</div>
+```
+
+</section>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" role="dialog"
+    aria-modal="true" aria-label="Full-size gallery image">
+
+```
+<button class="lightbox-close" id="lightboxClose"
+    aria-label="Close image preview">×</button>
+
+<button class="lightbox-prev" id="lightboxPrev"
+    aria-label="Previous image">‹</button>
+
+<div class="lightbox-content">
+    <img src="" alt="" id="lightboxImage">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+
+<button class="lightbox-next" id="lightboxNext"
+    aria-label="Next image">›</button>
+```
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+```
+<div class="container">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <h2>Irshad Interior Studio</h2>
+
+            <p>
+                Thoughtful spaces. Timeless details.
+                Design that makes everyday living feel special.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="projects.html">Our Projects</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Discover</h4>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span id="year"></span> Irshad Interior Studio. All rights reserved.</p>
+        <p>Designed with care and creativity.</p>
+    </div>
+
+</div>
+```
+
+</footer>
+
+<script>
+// MOBILE NAVIGATION
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("show");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        navLinks.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+        menuToggle.textContent = "☰";
+    });
+});
+
+// GALLERY CATEGORY FILTERS
+const filterButtons = document.querySelectorAll(".filter-btn");
+const galleryItems = Array.from(
+    document.querySelectorAll(".gallery-item")
+);
+
+filterButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+
+        filterButtons.forEach(function (item) {
+            item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const selectedCategory = button.dataset.filter;
+
+        galleryItems.forEach(function (item) {
+            const matches =
+                selectedCategory === "all" ||
+                item.dataset.category === selectedCategory;
+
+            item.classList.toggle("hidden", !matches);
+        });
+    });
+});
+
+// LIGHTBOX IMAGE PREVIEW
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCaption = document.getElementById("lightboxCaption");
+const closeButton = document.getElementById("lightboxClose");
+const previousButton = document.getElementById("lightboxPrev");
+const nextButton = document.getElementById("lightboxNext");
+
+let currentImageIndex = 0;
+let lastFocusedElement = null;
+
+function getVisibleItems() {
+    return galleryItems.filter(function (item) {
+        return !item.classList.contains("hidden");
+    });
+}
+
+function showImage(index) {
+    const visibleItems = getVisibleItems();
+
+    if (visibleItems.length === 0) return;
+
+    currentImageIndex =
+        (index + visibleItems.length) % visibleItems.length;
+
+    const item = visibleItems[currentImageIndex];
+    const image = item.querySelector("img");
+
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+    lightboxCaption.textContent = item.dataset.title || image.alt;
+}
+
+function openLightbox(item) {
+    const visibleItems = getVisibleItems();
+
+    currentImageIndex = visibleItems.indexOf(item);
+    lastFocusedElement = document.activeElement;
+
+    showImage(currentImageIndex);
+
+    lightbox.classList.add("open");
+    document.body.classList.add("no-scroll");
+    closeButton.focus();
+}
+
+function closeLightbox() {
+    lightbox.classList.remove("open");
+    document.body.classList.remove("no-scroll");
+    lightboxImage.src = "";
+
+    if (lastFocusedElement) {
+        lastFocusedElement.focus();
+    }
+}
+
+galleryItems.forEach(function (item) {
+    item.addEventListener("click", function () {
+        openLightbox(item);
+    });
+
+    item.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openLightbox(item);
+        }
+    });
+});
+
+closeButton.addEventListener("click", closeLightbox);
+
+previousButton.addEventListener("click", function () {
+    showImage(currentImageIndex - 1);
+});
+
+nextButton.addEventListener("click", function () {
+    showImage(currentImageIndex + 1);
+});
+
+lightbox.addEventListener("click", function (event) {
+    if (event.target === lightbox) {
+        closeLightbox();
+    }
+});
+
+document.addEventListener("keydown", function (event) {
+    if (!lightbox.classList.contains("open")) return;
+
+    if (event.key === "Escape") {
+        closeLightbox();
+    }
+
+    if (event.key === "ArrowLeft") {
+        showImage(currentImageIndex - 1);
+    }
+
+    if (event.key === "ArrowRight") {
+        showImage(currentImageIndex + 1);
+    }
+});
+
+// SCROLL REVEAL
+const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(function (element) {
+    observer.observe(element);
+});
+
+// COPYRIGHT YEAR
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+    <script src="script.js"></script>
+</body>
+</html>

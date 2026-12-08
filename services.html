@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Services | Irshad Interior Studio</title>
+
+<meta name="description" content="Explore premium interior design services by Irshad Interior Studio, including residential, commercial, modular kitchen and luxury interior design.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --greige: #D8D0C5;
+    --teal: #004D4D;
+    --cream: #F5F2ED;
+    --dark: #252927;
+    --white: #FFFFFF;
+    --text-light: #777873;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1180px, 90%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    background: rgba(245, 242, 237, 0.96);
+    border-bottom: 1px solid rgba(0, 77, 77, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(14px);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--teal);
+    font-size: 25px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    color: #777873;
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--teal);
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 7px;
+}
+
+.nav-cta {
+    background: var(--teal);
+    color: white !important;
+    padding: 13px 20px;
+    transition: 0.3s;
+}
+
+.nav-cta:hover {
+    background: #006565;
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--teal);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 520px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+    background:
+    linear-gradient(
+        90deg,
+        rgba(13, 35, 32, 0.90),
+        rgba(13, 35, 32, 0.60),
+        rgba(13, 35, 32, 0.25)
+    ),
+    url("images/interior-desing4.jpeg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 720px;
+    padding: 90px 0;
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1s ease both;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--greige);
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.1;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: #e4e3de;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 540px;
+    margin-bottom: 32px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 25px;
+    background: var(--greige);
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.35s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+.hero-number {
+    position: absolute;
+    right: 5%;
+    bottom: 38px;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    letter-spacing: 4px;
+    color: white;
+}
+
+/* INTRO */
+
+.intro {
+    padding: 100px 0 60px;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--teal);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    display: block;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 49px);
+    font-weight: 500;
+    line-height: 1.2;
+    max-width: 760px;
+    margin: 0 auto 20px;
+}
+
+.section-description {
+    max-width: 680px;
+    margin: auto;
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* SERVICES */
+
+.services-section {
+    padding: 35px 0 110px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.service-card {
+    background: #fff;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 8px 25px rgba(25, 38, 35, 0.05);
+}
+
+.service-card:hover {
+    box-shadow: 0 22px 45px rgba(25, 38, 35, 0.15);
+}
+
+.service-image {
+    height: 270px;
+    overflow: hidden;
+    position: relative;
+}
+
+.service-image img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.08);
+}
+
+.service-number {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    color: white;
+    background: rgba(0, 77, 77, 0.92);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+.service-content {
+    padding: 28px 26px 32px;
+}
+
+.service-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--teal);
+    font-weight: 500;
+    margin-bottom: 13px;
+}
+
+.service-content p {
+    color: var(--text-light);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 23px;
+}
+
+.service-link {
+    color: var(--teal);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.service-link:hover {
+    gap: 17px;
+}
+
+/* PROCESS */
+
+.process-section {
+    background: var(--teal);
+    color: white;
+    padding: 100px 0;
+}
+
+.process-section .section-label {
+    color: var(--greige);
+}
+
+.process-section .section-title {
+    color: white;
+    margin-left: 0;
+}
+
+.process-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: end;
+    margin-bottom: 60px;
+}
+
+.process-intro p {
+    color: #d2ddda;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}
+
+.process-card {
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+.process-card span {
+    color: var(--greige);
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+}
+
+.process-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 500;
+    margin: 20px 0 12px;
+}
+
+.process-card p {
+    color: #d2ddda;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* CTA */
+
+.cta-section {
+    padding: 100px 0;
+}
+
+.cta-box {
+    position: relative;
+    padding: 75px 30px;
+    text-align: center;
+    background:
+        linear-gradient(rgba(245,242,237,0.90), rgba(245,242,237,0.92)),
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+    border: 1px solid rgba(0,77,77,0.12);
+}
+
+.cta-box .section-title {
+    max-width: 720px;
+}
+
+.cta-box p {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 28px;
+    line-height: 1.8;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 16px 28px;
+    background: var(--teal);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background: #006565;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #202725;
+    color: white;
+    padding: 55px 0 25px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 35px;
+}
+
+.footer-brand {
+    max-width: 340px;
+}
+
+.footer-brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #b9c0bb;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-links h4 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    color: var(--greige);
+}
+
+.footer-links a {
+    display: block;
+    color: #b9c0bb;
+    font-size: 13px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: #b9c0bb;
+    font-size: 11px;
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 40px;
+    }
+}
+
+@media (max-width: 760px) {
+    .navbar {
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        padding: 25px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        border-bottom: 1px solid #ddd5ca;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-links .nav-cta {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .hero-number {
+        font-size: 13px;
+    }
+
+    .intro {
+        padding-top: 75px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-image {
+        height: 290px;
+    }
+
+    .process-intro {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cta-box {
+        padding: 60px 22px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 450px) {
+    .logo {
+        font-size: 21px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-image {
+        height: 240px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+```
+    <a href="index.html" class="logo">
+        Irshad Interior Studio
+        <span>Design • Detail • Living</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="nav-cta">Let's Connect ↗</a>
+    </nav>
+
+</div>
+```
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+```
+        <span class="eyebrow">Thoughtful Design · Timeless Living</span>
+
+        <h1>Spaces Designed<br>Around Your Life.</h1>
+
+        <p>
+            From beautiful homes to inspiring workspaces, we create
+            thoughtful interiors that combine functionality, comfort,
+            and timeless elegance.
+        </p>
+
+        <a href="#services" class="btn">
+            Explore Our Services <span>↘</span>
+        </a>
+
+    </div>
+</div>
+
+<div class="hero-number">DESIGN WITH PURPOSE — 01</div>
+```
+
+</section>
+
+<!-- INTRO -->
+
+<section class="intro container reveal">
+
+```
+<span class="section-label">What We Do</span>
+
+<h2 class="section-title">
+    Every Space Has a Story.<br>
+    Let's Design Yours.
+</h2>
+
+<p class="section-description">
+    Great interiors are more than beautiful rooms. They reflect your
+    personality, support your everyday life, and make every moment feel
+    special. Our services bring your vision to life with thoughtful
+    planning and considered details.
+</p>
+```
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services-section container" id="services">
+
+```
+<div class="services-grid">
+
+    <!-- SERVICE 1 -->
+    <article class="service-card reveal">
+
+        <div class="service-image">
+            <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+                alt="Elegant modern living room interior"
+                loading="lazy">
+            <span class="service-number">01</span>
+        </div>
+
+        <div class="service-content">
+            <h3>Residential Interiors</h3>
+
+            <p>
+                Personalised home interiors designed around your lifestyle,
+                with beautiful living rooms, bedrooms, dining spaces,
+                and thoughtful finishing touches.
+            </p>
+
+            <a href="contact.html" class="service-link">
+                Discuss Your Home <span>↗</span>
+            </a>
+        </div>
+
+    </article>
+
+    <!-- SERVICE 2 -->
+    <article class="service-card reveal">
+
+        <div class="service-image">
+            <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
+                alt="Premium contemporary interior design"
+                loading="lazy">
+            <span class="service-number">02</span>
+        </div>
+
+        <div class="service-content">
+            <h3>Luxury Interior Design</h3>
+
+            <p>
+                Refined interiors featuring harmonious colours,
+                premium-looking finishes, statement lighting,
+                and carefully selected furnishings.
+            </p>
+
+            <a href="contact.html" class="service-link">
+                Explore Luxury Design <span>↗</span>
+            </a>
+        </div>
+
+    </article>
+
+    <!-- SERVICE 3 -->
+    <article class="service-card reveal">
+
+        <div class="service-image">
+            <img
+                src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85"
+                alt="Modern modular kitchen design"
+                loading="lazy">
+            <span class="service-number">03</span>
+        </div>
+
+        <div class="service-content">
+            <h3>Modular Kitchen</h3>
+
+            <p>
+                Practical kitchen layouts with smart storage,
+                efficient work zones, elegant cabinetry,
+                and a clean, contemporary finish.
+            </p>
+
+            <a href="contact.html" class="service-link">
+                Plan Your Kitchen <span>↗</span>
+            </a>
+        </div>
+
+    </article>
+
+    <!-- SERVICE 4 -->
+    <article class="service-card reveal">
+
+        <div class="service-image">
+            <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+                alt="Professional modern office interior"
+                loading="lazy">
+            <span class="service-number">04</span>
+        </div>
+
+        <div class="service-content">
+            <h3>Commercial Spaces</h3>
+
+            <p>
+                Professional offices, studios, and business spaces
+                designed to balance productivity, comfort,
+                brand identity, and visual appeal.
+            </p>
+
+            <a href="contact.html" class="service-link">
+                Design Your Workspace <span>↗</span>
+            </a>
+        </div>
+
+    </article>
+
+    <!-- SERVICE 5 -->
+    <article class="service-card reveal">
+
+        <div class="service-image">
+            <img
+                src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85"
+                alt="Contemporary furniture and interior styling"
+                loading="lazy">
+            <span class="service-number">05</span>
+        </div>
+
+        <div class="service-content">
+            <h3>Furniture & Styling</h3>
+
+            <p>
+                Thoughtfully selected furniture, artwork, fabrics,
+                decorative accents, and lighting that bring
+                the entire space together.
+            </p>
+
+            <a href="contact.html" class="service-link">
+                Style Your Space <span>↗</span>
+            </a>
+        </div>
+
+    </article>
+
+    <!-- SERVICE 6 -->
+    <article class="service-card reveal">
+
+        <div class="service-image">
+            <img
+                src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+                alt="Interior design concept with elegant finishes"
+                loading="lazy">
+            <span class="service-number">06</span>
+        </div>
+
+        <div class="service-content">
+            <h3>Space Planning & Consultation</h3>
+
+            <p>
+                Layout guidance, material suggestions, colour
+                palettes, and design consultations to help
+                you make confident design decisions.
+            </p>
+
+            <a href="contact.html" class="service-link">
+                Book a Consultation <span>↗</span>
+            </a>
+        </div>
+
+    </article>
+
+</div>
+```
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process-section">
+
+```
+<div class="container">
+
+    <div class="process-intro reveal">
+
+        <div>
+            <span class="section-label">Our Approach</span>
+
+            <h2 class="section-title">
+                From First Idea<br>to Final Detail.
+            </h2>
+        </div>
+
+        <p>
+            A considered design process helps every detail come together.
+            We focus on understanding your needs, developing a clear
+            vision, and shaping a space that feels right for you.
+        </p>
+
+    </div>
+
+    <div class="process-grid">
+
+        <div class="process-card reveal">
+            <span>01</span>
+            <h3>Discover</h3>
+            <p>
+                We understand your requirements, lifestyle,
+                preferences, and design goals.
+            </p>
+        </div>
+
+        <div class="process-card reveal">
+            <span>02</span>
+            <h3>Design</h3>
+            <p>
+                We develop concepts, layouts, colours,
+                and material selections for your space.
+            </p>
+        </div>
+
+        <div class="process-card reveal">
+            <span>03</span>
+            <h3>Refine</h3>
+            <p>
+                We review the details and refine the design
+                direction to match your vision.
+            </p>
+        </div>
+
+        <div class="process-card reveal">
+            <span>04</span>
+            <h3>Bring to Life</h3>
+            <p>
+                The final design comes together through
+                carefully considered finishing details.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta-section container">
+
+```
+<div class="cta-box reveal">
+
+    <span class="section-label">Your Space, Your Story</span>
+
+    <h2 class="section-title">
+        Ready to Create Something Beautiful?
+    </h2>
+
+    <p>
+        Tell us about your space and your ideas.<br>
+        Let's explore what we can create together.
+    </p>
+
+    <a href="contact.html" class="cta-button">
+        Start Your Design Journey ↗
+    </a>
+
+</div>
+```
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+```
+<div class="container">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <h2>Irshad Interior Studio</h2>
+
+            <p>
+                Thoughtful spaces. Timeless details.
+                Design that makes everyday living feel special.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="projects.html">Our Projects</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Discover</h4>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span id="year"></span> Irshad Interior Studio. All rights reserved.</p>
+        <p>Designed with care and creativity.</p>
+    </div>
+
+</div>
+```
+
+</footer>
+
+<script>
+// MOBILE NAVIGATION
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("show");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+// CLOSE MENU AFTER CLICKING A LINK
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        navLinks.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+        menuToggle.textContent = "☰";
+    });
+});
+
+// SCROLL REVEAL ANIMATION
+const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(function (element) {
+    observer.observe(element);
+});
+
+// SUBTLE 3D CARD HOVER ON DESKTOP
+const cards = document.querySelectorAll(".service-card");
+
+cards.forEach(function (card) {
+
+    card.addEventListener("mousemove", function (event) {
+        if (window.innerWidth <= 760) return;
+
+        const rect = card.getBoundingClientRect();
+
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        const rotateY = ((x / rect.width) - 0.5) * 5;
+        const rotateX = ((0.5 - y / rect.height)) * 5;
+
+        card.style.transform =
+            `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+    });
+
+    card.addEventListener("mouseleave", function () {
+        card.style.transform =
+            "perspective(1000px) rotateX(0) rotateY(0) translateY(0)";
+    });
+
+});
+
+// AUTOMATIC COPYRIGHT YEAR
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+    <script src="script.js"></script>
+</body>
+</html>

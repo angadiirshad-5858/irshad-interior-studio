@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Irshad Interior Studio | Thoughtful Luxury Interiors</title>
+
+    <meta name="description"
+          content="Discover timeless interior design with Irshad Interior Studio. We create elegant living spaces, luxury bedrooms and sophisticated modern homes.">
+
+    <meta name="theme-color" content="#004D4D">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        :root {
+            --greige: #D8D0C5;
+            --deep-teal: #004D4D;
+            --cream: #F5F2ED;
+            --dark: #252927;
+            --muted: #77766F;
+            --white: #FFFFFF;
+            --serif: 'Playfair Display', Georgia, serif;
+            --sans: 'DM Sans', Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--dark);
+            font-family: var(--sans);
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        button,
+        input,
+        textarea {
+            font: inherit;
+        }
+
+        .announcement {
+            padding: 9px 20px;
+            background: var(--deep-teal);
+            color: var(--white);
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* NAVIGATION */
+
+        .navbar {
+            position: absolute;
+            top: 37px;
+            left: 0;
+            z-index: 10;
+            width: 100%;
+            padding: 25px 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            color: var(--white);
+            border-bottom: 1px solid rgba(255,255,255,0.25);
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+            flex-shrink: 0;
+        }
+
+        .brand-name {
+            font-family: var(--serif);
+            font-size: 25px;
+            letter-spacing: 0.5px;
+        }
+
+        .brand-subtitle {
+            margin-top: 5px;
+            font-size: 9px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            position: relative;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--greige);
+            content: "";
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            padding: 12px 18px;
+            border: 1px solid rgba(255,255,255,0.8);
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: background 0.3s, color 0.3s;
+            white-space: nowrap;
+        }
+
+        .nav-cta:hover {
+            background: var(--greige);
+            color: var(--deep-teal);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: 0;
+            color: white;
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* HERO SECTION */
+.hero {
+    position: relative;
+    min-height: 760px;
+    height: 92vh;
+    max-height: 950px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #454944;
+    color: var(--white);
+}
+        .hero-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+.hero::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        rgba(13, 35, 32, 0.90) 0%,
+        rgba(13, 35, 32, 0.60) 50%,
+        rgba(13, 35, 32, 0.25) 100%
+    );
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            width: min(760px, 85%);
+            margin-left: 9%;
+            padding-top: 75px;
+            animation: fadeUp 1.1s ease both;
+        }
+
+        .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 25px;
+            color: var(--greige);
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .eyebrow::before {
+            width: 42px;
+            height: 1px;
+            background: var(--greige);
+            content: "";
+        }
+
+        .hero h1 {
+            max-width: 750px;
+            font-family: var(--serif);
+            font-size: clamp(45px, 6.3vw, 88px);
+            font-weight: 400;
+            line-height: 1.12;
+            letter-spacing: -1.5px;
+        }
+
+        .hero h1 span {
+            color: var(--greige);
+            font-style: italic;
+        }
+
+        .hero-description {
+            max-width: 480px;
+            margin-top: 27px;
+            color: rgba(255,255,255,0.86);
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            padding: 15px 24px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: 0.3s ease;
+        }
+
+        .btn-primary {
+            background: var(--greige);
+            color: var(--deep-teal);
+            border: 1px solid var(--greige);
+        }
+
+        .btn-primary:hover {
+            background: var(--white);
+            border-color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255,255,255,0.65);
+            color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--deep-teal);
+        }
+
+        .hero-note {
+            position: absolute;
+            right: 6%;
+            bottom: 42px;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--white);
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero-note::before {
+            width: 35px;
+            height: 1px;
+            background: var(--greige);
+            content: "";
+        }
+
+        /* INTRODUCTION */
+
+        .intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            padding: 115px 9%;
+        }
+
+        .section-label {
+            margin-bottom: 17px;
+            color: var(--deep-teal);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-family: var(--serif);
+            font-size: clamp(34px, 4vw, 53px);
+            font-weight: 400;
+            line-height: 1.25;
+        }
+
+        .section-title em {
+            color: var(--deep-teal);
+            font-weight: 400;
+        }
+
+        .intro-text {
+            margin-top: 23px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 28px;
+            padding-bottom: 7px;
+            color: var(--deep-teal);
+            border-bottom: 1px solid var(--deep-teal);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .intro-image-wrap {
+            position: relative;
+            padding: 0 0 28px 28px;
+        }
+
+        .intro-image-wrap::before {
+            position: absolute;
+            top: 25px;
+            left: 0;
+            z-index: 0;
+            width: 75%;
+            height: 85%;
+            background: var(--greige);
+            content: "";
+        }
+
+        .intro-image {
+            position: relative;
+            z-index: 1;
+            height: 440px;
+        }
+
+        .image-caption {
+            position: absolute;
+            right: -15px;
+            bottom: 0;
+            z-index: 2;
+            padding: 17px 23px;
+            background: var(--deep-teal);
+            color: var(--white);
+            font-family: var(--serif);
+            font-size: 17px;
+            font-style: italic;
+        }
+
+        /* SERVICES */
+
+        .services {
+            padding: 100px 7%;
+            background: #E9E3DA;
+        }
+
+        .section-heading {
+            max-width: 650px;
+            margin: 0 auto 55px;
+            text-align: center;
+        }
+
+        .section-heading .section-title {
+            margin-bottom: 16px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: var(--cream);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(0, 77, 77, 0.12);
+        }
+
+        .service-image-wrap {
+            overflow: hidden;
+        }
+
+        .service-image {
+            height: 285px;
+            transition: transform 0.6s ease;
+        }
+
+        .service-card:hover .service-image {
+            transform: scale(1.05);
+        }
+
+        .service-content {
+            padding: 25px 24px 30px;
+        }
+
+        .service-number {
+            color: #9B978D;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .service-content h3 {
+            margin-top: 8px;
+            color: var(--deep-teal);
+            font-family: var(--serif);
+            font-size: 25px;
+            font-weight: 400;
+        }
+
+        .service-content p {
+            margin-top: 10px;
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .service-link {
+            display: inline-block;
+            margin-top: 18px;
+            color: var(--deep-teal);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* FEATURED PROJECT */
+
+        .featured {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            align-items: center;
+            gap: 75px;
+            padding: 115px 9%;
+        }
+
+        .featured-image-wrap {
+            position: relative;
+        }
+
+        .featured-image {
+            height: 520px;
+        }
+
+        .featured-tag {
+            position: absolute;
+            right: -15px;
+            bottom: 30px;
+            padding: 14px 20px;
+            background: var(--greige);
+            color: var(--deep-teal);
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .featured-copy h2 {
+            margin-bottom: 20px;
+        }
+
+        .featured-copy p {
+            margin-top: 17px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .project-details {
+            display: flex;
+            gap: 35px;
+            margin-top: 30px;
+            padding-top: 23px;
+            border-top: 1px solid #D9D2C8;
+        }
+
+        .project-detail strong {
+            display: block;
+            color: var(--deep-teal);
+            font-family: var(--serif);
+            font-size: 21px;
+            font-weight: 400;
+        }
+
+        .project-detail span {
+            color: var(--muted);
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* DESIGN PHILOSOPHY */
+
+        .philosophy {
+            padding: 100px 9%;
+            background: var(--deep-teal);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .philosophy .section-label {
+            color: var(--greige);
+        }
+
+        .philosophy h2 {
+            max-width: 850px;
+            margin: 0 auto;
+            font-family: var(--serif);
+            font-size: clamp(34px, 5vw, 60px);
+            font-weight: 400;
+            line-height: 1.35;
+        }
+
+        .philosophy h2 em {
+            color: var(--greige);
+        }
+
+        .philosophy p {
+            max-width: 590px;
+            margin: 25px auto 0;
+            color: rgba(255,255,255,0.78);
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        /* CALL TO ACTION */
+
+        .contact-cta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            padding: 75px 9%;
+            background: var(--greige);
+        }
+
+        .contact-cta h2 {
+            max-width: 620px;
+            font-family: var(--serif);
+            font-size: clamp(30px, 4vw, 47px);
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        .contact-cta p {
+            margin-top: 12px;
+            color: #555A55;
+            font-size: 13px;
+        }
+
+        .contact-cta .btn {
+            flex-shrink: 0;
+            background: var(--deep-teal);
+            color: var(--white);
+            border: 1px solid var(--deep-teal);
+        }
+
+        .contact-cta .btn:hover {
+            background: transparent;
+            color: var(--deep-teal);
+        }
+
+        /* FOOTER */
+
+        .footer {
+            padding: 65px 9% 25px;
+            background: #173A39;
+            color: var(--white);
+        }
+
+        .footer-main {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 55px;
+            padding-bottom: 45px;
+        }
+
+        .footer-brand p {
+            max-width: 330px;
+            margin-top: 20px;
+            color: rgba(255,255,255,0.68);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .footer h4 {
+            margin-bottom: 19px;
+            color: var(--greige);
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            list-style: none;
+        }
+
+        .footer-links a,
+        .footer-contact p {
+            color: rgba(255,255,255,0.75);
+            font-size: 12px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--greige);
+        }
+
+        .footer-contact p + p {
+            margin-top: 10px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding-top: 23px;
+            border-top: 1px solid rgba(255,255,255,0.18);
+            color: rgba(255,255,255,0.62);
+            font-size: 11px;
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 1050px) {
+            .navbar {
+                padding-right: 4%;
+                padding-left: 4%;
+            }
+
+            .nav-links {
+                gap: 16px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+
+            .intro,
+            .featured {
+                gap: 45px;
+                padding-right: 6%;
+                padding-left: 6%;
+            }
+
+            .service-image {
+                height: 230px;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .navbar {
+                padding: 20px 6%;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-cta {
+                display: none;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 12px 6% 22px;
+                background: var(--deep-teal);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li a {
+                display: block;
+                padding: 12px 0;
+                font-size: 13px;
+            }
+
+            .nav-links a::after {
+                display: none;
+            }
+
+            .hero {
+                min-height: 700px;
+                height: 85vh;
+            }
+
+            .hero-content {
+                margin-left: 7%;
+                padding-top: 60px;
+            }
+
+            .intro,
+            .featured {
+                grid-template-columns: 1fr;
+                gap: 45px;
+                padding: 80px 7%;
+            }
+
+            .intro-image-wrap {
+                max-width: 600px;
+            }
+
+            .service-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .featured-image {
+                height: 420px;
+            }
+
+            .contact-cta {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 65px 7%;
+            }
+
+            .footer-main {
+                grid-template-columns: 1fr 1fr;
+                gap: 35px;
+            }
+
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .announcement {
+                font-size: 9px;
+                letter-spacing: 1.3px;
+            }
+
+            .brand-name {
+                font-size: 21px;
+            }
+
+            .brand-subtitle {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .hero {
+                min-height: 680px;
+                height: 88vh;
+            }
+
+            .hero-content {
+                width: 88%;
+                margin-left: 6%;
+            }
+
+            .hero h1 {
+                font-size: 47px;
+            }
+
+            .hero-description {
+                font-size: 13px;
+            }
+
+            .hero-actions {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 13px;
+            }
+
+            .hero-note {
+                right: 6%;
+                bottom: 25px;
+                font-size: 8px;
+            }
+
+            .intro,
+            .featured {
+                padding-top: 65px;
+                padding-bottom: 65px;
+            }
+
+            .intro-image {
+                height: 330px;
+            }
+
+            .services {
+                padding: 70px 6%;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-image {
+                height: 280px;
+            }
+
+            .featured-image {
+                height: 340px;
+            }
+
+            .featured-tag {
+                right: -5px;
+            }
+
+            .project-details {
+                gap: 20px;
+            }
+
+            .philosophy {
+                padding: 75px 7%;
+            }
+
+            .footer {
+                padding: 55px 7% 22px;
+            }
+
+            .footer-main {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .footer-brand {
+                grid-column: auto;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+        Thoughtfully designed spaces · Timeless by nature
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="brand" aria-label="Irshad Interior Studio Home">
+            <span class="brand-name">Irshad Interior Studio</span>
+            <span class="brand-subtitle">Interiors · Architecture · Living</span>
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            ☰
+        </button>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="contact.html" class="nav-cta">Book a Consultation ↗</a>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <img
+                class="hero-image"
+                src="images/interior-desing6.jpeg"
+                alt="Elegant contemporary living room with warm neutral tones"
+                fetchpriority="high">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    The Art of Thoughtful Living
+                </div>
+
+                <h1>
+                    Spaces that feel like <span>home.</span>
+                </h1>
+
+                <p class="hero-description">
+                    We bring together timeless aesthetics, natural textures
+                    and thoughtful details to create interiors that reflect
+                    your personality and elevate the way you live.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="projects.html" class="btn btn-primary">
+                        Explore Our Work <span>↗</span>
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline">
+                        Discover Our Studio
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-note">
+                Considered design. Lasting beauty.
+            </div>
+
+        </section>
+
+        <!-- INTRODUCTION -->
+
+        <section class="intro reveal">
+
+            <div class="intro-copy">
+
+                <div class="section-label">
+                    Welcome to Irshad Interior Studio
+                </div>
+
+                <h2 class="section-title">
+                    Where thoughtful design meets
+                    <em>everyday elegance.</em>
+                </h2>
+
+                <p class="intro-text">
+                    A beautiful interior is more than what meets the eye.
+                    It is the feeling of walking into a room that understands
+                    you. Our approach combines refined materials, balanced
+                    colours and carefully considered layouts to create spaces
+                    that feel personal, welcoming and timeless.
+                </p>
+
+                <p class="intro-text">
+                    From intimate corners to complete homes, every detail
+                    has a purpose and every space tells a story.
+                </p>
+
+                <a href="about.html" class="text-link">
+                    Our Design Philosophy <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="intro-image-wrap">
+
+                <img
+                    class="intro-image"
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85"
+                    alt="Beautifully designed contemporary home interior"
+                    loading="lazy">
+
+                <div class="image-caption">
+                    A home, uniquely yours.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICES -->
+
+        <section class="services">
+
+            <div class="section-heading reveal">
+
+                <div class="section-label">
+                    What We Create
+                </div>
+
+                <h2 class="section-title">
+                    Designed around the way <em>you live.</em>
+                </h2>
+
+                <p>
+                    Thoughtful interiors for every room, every mood
+                    and every chapter of life.
+                </p>
+
+            </div>
+
+            <div class="service-grid">
+
+                <!-- LIVING ROOM -->
+
+                <article class="service-card reveal">
+
+                    <div class="service-image-wrap">
+                        <img
+                            class="service-image"
+                            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
+                            alt="Sophisticated living room interior"
+                            loading="lazy">
+                    </div>
+
+                    <div class="service-content">
+                        <span class="service-number">01 / LIVING</span>
+
+                        <h3>Living Spaces</h3>
+
+                        <p>
+                            Inviting living rooms with harmonious colours,
+                            layered textures and effortless sophistication.
+                        </p>
+
+                        <a href="services.html" class="service-link">
+                            Discover More →
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- BEDROOM -->
+
+                <article class="service-card reveal">
+
+                    <div class="service-image-wrap">
+                        <img
+                            class="service-image"
+                            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80"
+                            alt="Warm and elegant bedroom design"
+                            loading="lazy">
+                    </div>
+
+                    <div class="service-content">
+                        <span class="service-number">02 / BEDROOM</span>
+
+                        <h3>Private Retreats</h3>
+
+                        <p>
+                            Calm, comfortable bedrooms designed for rest,
+                            relaxation and understated luxury.
+                        </p>
+
+                        <a href="services.html" class="service-link">
+                            Discover More →
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- KITCHEN -->
+
+                <article class="service-card reveal">
+
+                    <div class="service-image-wrap">
+                        <img
+                            class="service-image"
+                            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+                            alt="Modern home with thoughtfully designed architecture"
+                            loading="lazy">
+                    </div>
+
+                    <div class="service-content">
+                        <span class="service-number">03 / KITCHEN & HOME</span>
+
+                        <h3>Modern Living</h3>
+
+                        <p>
+                            Functional kitchens and cohesive home interiors
+                            that balance beauty with everyday practicality.
+                        </p>
+
+                        <a href="services.html" class="service-link">
+                            Discover More →
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED PROJECT -->
+
+        <section class="featured reveal">
+
+            <div class="featured-image-wrap">
+
+                <img
+                    class="featured-image"
+                    src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85"
+                    alt="Contemporary luxury home interior with refined finishes"
+                    loading="lazy">
+
+                <div class="featured-tag">
+                    Signature Inspiration
+                </div>
+
+            </div>
+
+            <div class="featured-copy">
+
+                <div class="section-label">
+                    A Study in Simplicity
+                </div>
+
+                <h2 class="section-title">
+                    The beauty of
+                    <em>less, done beautifully.</em>
+                </h2>
+
+                <p>
+                    Imagine a home where every element belongs. Natural
+                    materials bring warmth, sculptural furniture creates
+                    character, and a considered palette makes every room
+                    feel effortlessly connected.
+                </p>
+
+                <p>
+                    Our design philosophy celebrates quality over excess,
+                    creating interiors that remain beautiful beyond changing
+                    trends.
+                </p>
+
+                <div class="project-details">
+
+                    <div class="project-detail">
+                        <strong>01</strong>
+                        <span>Thoughtful Layouts</span>
+                    </div>
+
+                    <div class="project-detail">
+                        <strong>02</strong>
+                        <span>Natural Textures</span>
+                    </div>
+
+                    <div class="project-detail">
+                        <strong>03</strong>
+                        <span>Timeless Style</span>
+                    </div>
+
+                </div>
+
+                <a href="projects.html" class="text-link">
+                    Explore Design Inspirations <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- DESIGN PHILOSOPHY -->
+
+        <section class="philosophy reveal">
+
+            <div class="section-label">
+                Our Philosophy
+            </div>
+
+            <h2>
+                Good design is not just seen.
+                It is <em>felt.</em>
+            </h2>
+
+            <p>
+                We believe that the most meaningful spaces are created
+                with intention. Every material, colour and detail should
+                work together to make a house feel truly personal.
+            </p>
+
+        </section>
+
+        <!-- CONTACT CTA -->
+
+        <section class="contact-cta reveal">
+
+            <div>
+                <h2>
+                    Have a space in mind?
+                    Let's make it meaningful.
+                </h2>
+
+                <p>
+                    Start your interior design journey with Irshad Interior Studio.
+                </p>
+            </div>
+
+            <a href="contact.html" class="btn">
+                Let's Talk About Your Space <span>↗</span>
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="brand">
+                    <span class="brand-name">Irshad Interior Studio</span>
+                    <span class="brand-subtitle">Interiors · Architecture · Living</span>
+                </a>
+
+                <p>
+                    Creating thoughtful, elegant and timeless interiors
+                    inspired by the way people live.
+                </p>
+
+            </div>
+
+            <div>
+                <h4>Explore</h4>
+
+                <ul class="footer-links">
+                    <li><a href="about.html">About the Studio</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="projects.html">Selected Projects</a></li>
+                    <li><a href="gallery.html">Interior Gallery</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h4>Get in Touch</h4>
+
+                <p>Have a project in mind?</p>
+                <p>We would love to hear your ideas.</p>
+
+                <p>
+                    <a href="contact.html">Contact Our Studio →</a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear">2026</span> Irshad Interior Studio.
+                All rights reserved.
+            </p>
+
+            <p>Designed with intention. Created with care.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+    <script>
+        // Mobile navigation
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });
+
+        // Close mobile navigation after clicking a link
+        navLinks.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navLinks.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+                menuToggle.textContent = "☰";
+            });
+        });
+
+        // Reveal sections while scrolling
+        const revealElements = document.querySelectorAll(".reveal");
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            });
+
+            revealElements.forEach(function (element) {
+                observer.observe(element);
+            });
+        } else {
+            revealElements.forEach(function (element) {
+                element.classList.add("visible");
+            });
+        }
+
+        // Automatically update copyright year
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
