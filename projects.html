@@ -54,52 +54,85 @@ img {
     width: min(1180px, 90%);
     margin: auto;
 }
-/* HOME PAGE STYLE HEADER */
+
+/* NAVIGATION */
 
 header {
-    position: absolute !important;
-    top: 37px !important;
-    left: 0;
-    width: 100%;
-    min-height: 100px;
+    position: sticky;
+    top: 0;
     z-index: 1000;
-    padding: 25px 6%;
+    background: rgba(245, 242, 237, 0.96);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(0, 77, 77, 0.12);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--teal);
+    font-size: 24px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+.nav-links {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-
-    background: transparent !important;
-    backdrop-filter: none !important;
-    border-bottom: 1px solid rgba(255,255,255,0.25);
+    gap: 26px;
 }
 
-header .logo {
-    color: #fff !important;
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-header .logo span {
-    color: rgba(255,255,255,0.8) !important;
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--teal);
 }
 
-header .nav-links a {
-    color: #fff !important;
+.nav-links a.active {
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 7px;
 }
 
-header .nav-links a:hover,
-header .nav-links a.active {
-    color: #D8D0C5 !important;
+.nav-cta {
+    background: var(--teal);
+    color: white !important;
+    padding: 13px 19px;
 }
 
-header .nav-cta {
-    background: transparent !important;
-    color: #fff !important;
-    border: 1px solid rgba(255,255,255,0.8);
+.nav-cta:hover {
+    background: #006565;
 }
 
-header .menu-toggle {
+.menu-toggle {
     display: none;
+    border: none;
+    background: transparent;
+    color: var(--teal);
+    font-size: 28px;
+    cursor: pointer;
 }
+
 /* HERO */
 
 .hero {
@@ -669,15 +702,13 @@ footer {
 </head>
 
 <body>
-<div class="announcement">
-    Thoughtfully designed spaces · Timeless by nature
-</div>
+
 <!-- NAVIGATION -->
 
 <header>
     <div class="container navbar">
 
-
+```
     <a href="index.html" class="logo">
         Irshad Interior Studio
         <span>Design • Detail • Living</span>
@@ -698,7 +729,7 @@ footer {
     </nav>
 
 </div>
-
+```
 
 </header>
 
@@ -706,7 +737,7 @@ footer {
 
 <section class="hero">
 
-
+```
 <div class="container">
     <div class="hero-content">
 
@@ -728,7 +759,7 @@ footer {
 </div>
 
 <div class="hero-label">OUR DESIGN PORTFOLIO — 01</div>
-
+```
 
 </section>
 
@@ -736,6 +767,7 @@ footer {
 
 <section class="intro container reveal">
 
+```
 <span class="section-label">Selected Design Concepts</span>
 
 <h2 class="section-title">
@@ -747,7 +779,7 @@ footer {
     each design concept explores the balance between function,
     atmosphere, materials, and timeless style.
 </p>
-
+```
 
 </section>
 
@@ -755,7 +787,7 @@ footer {
 
 <section class="projects-section container" id="projects">
 
-
+```
 <div class="filter-buttons reveal">
     <button class="filter-btn active" data-filter="all">All Projects</button>
     <button class="filter-btn" data-filter="living">Living Spaces</button>
@@ -959,7 +991,7 @@ footer {
     </article>
 
 </div>
-
+```
 
 </section>
 
@@ -967,7 +999,7 @@ footer {
 
 <section class="featured">
 
-
+```
 <div class="container featured-grid">
 
     <div class="featured-image reveal">
@@ -1002,7 +1034,7 @@ footer {
     </div>
 
 </div>
-
+```
 
 </section>
 
@@ -1010,7 +1042,7 @@ footer {
 
 <section class="cta-section container">
 
-
+```
 <div class="cta-box reveal">
 
     <span class="section-label">Have a Space in Mind?</span>
@@ -1029,7 +1061,7 @@ footer {
     </a>
 
 </div>
-
+```
 
 </section>
 
@@ -1037,7 +1069,7 @@ footer {
 
 <footer>
 
-
+```
 <div class="container">
 
     <div class="footer-top">
@@ -1073,7 +1105,7 @@ footer {
     </div>
 
 </div>
-
+```
 
 </footer>
 
