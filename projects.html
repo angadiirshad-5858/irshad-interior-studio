@@ -55,84 +55,56 @@ img {
     margin: auto;
 }
 
-/* NAVIGATION */
+/* NAVIGATION — SAME AS HOME PAGE */
 
-header {
-    position: sticky;
-    top: 0;
+header.navbar {
+    position: absolute;
+    top: 37px;
+    left: 0;
     z-index: 1000;
-    background: rgba(245, 242, 237, 0.96);
-    backdrop-filter: blur(14px);
-    border-bottom: 1px solid rgba(0, 77, 77, 0.12);
-}
-
-.navbar {
-    min-height: 82px;
+    width: 100%;
+    padding: 25px 6%;
+    min-height: auto;
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    align-items: center;
-    gap: 25px;
-}
-
-.logo {
-    font-family: 'Playfair Display', serif;
-    color: var(--teal);
-    font-size: 24px;
-    font-weight: 600;
-    white-space: nowrap;
-}
-
-.logo span {
-    display: block;
-    font-family: 'DM Sans', sans-serif;
-    color: var(--muted);
-    font-size: 9px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    margin-top: 3px;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 26px;
-}
-
-.nav-links a {
-    font-size: 12px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: var(--teal);
-}
-
-.nav-links a.active {
-    border-bottom: 2px solid var(--teal);
-    padding-bottom: 7px;
-}
-
-.nav-cta {
-    background: var(--teal);
-    color: white !important;
-    padding: 13px 19px;
-}
-
-.nav-cta:hover {
-    background: #006565;
-}
-
-.menu-toggle {
-    display: none;
-    border: none;
+    gap: 30px;
+    color: #FFFFFF;
     background: transparent;
-    color: var(--teal);
-    font-size: 28px;
-    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
 }
 
+header.navbar .logo {
+    color: #FFFFFF;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+}
+
+header.navbar .logo span {
+    color: rgba(255,255,255,0.80);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+header.navbar .nav-links a {
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+header.navbar .nav-links a:hover {
+    color: #D8D0C5;
+}
+
+header.navbar .nav-cta {
+    background: transparent;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+header.navbar .nav-cta:hover {
+    background: #D8D0C5;
+    color: #004D4D !important;
+}
 /* HERO */
 
 .hero {
@@ -702,7 +674,9 @@ footer {
 </head>
 
 <body>
-
+<div class="announcement">
+    Thoughtfully designed spaces · Timeless by nature
+</div>
 <!-- NAVIGATION -->
 
 <header>
